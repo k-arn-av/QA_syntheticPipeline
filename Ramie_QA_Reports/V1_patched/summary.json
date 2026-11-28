@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-11-28T02:40:55.665897+00:00",
+  "dataset_path": "D:\\research\\Ramie\\Assets\\Snapshots\\ramie_dataset_v1",
+  "images": 96,
+  "label_files": 96,
+  "paired_images": 96,
+  "images_without_labels": [],
+  "labels_without_images": [],
+  "unreadable_images": [],
+  "dimensions": {
+    "640x640": 96
+  },
+  "annotation_rows": 228,
+  "in_bounds": 228,
+  "invalid_rows": 0,
+  "invalid_percent": 0.0,
+  "empty_label_files": 0,
+  "empty_label_percent": 0.0,
+  "status_counts": {
+    "in_bounds": 228
+  },
+  "all_class_counts": {
+    "0": 197,
+    "1": 31
+  },
+  "in_bounds_class_counts": {
+    "0": 197,
+    "1": 31
+  },
+  "exact_duplicate_groups": [],
+  "exact_duplicate_group_count": 0,
+  "all_pairs_near_duplicate_candidate_count": 7,
+  "adjacent_pairs": 95,
+  "adjacent_similarity_candidate_count": 0,
+  "issues": [],
+  "gate": {
+    "verdict": "REVIEW",
+    "failed_rules": [],
+    "review_triggers": [
+      "Near-duplicate candidate pairs detected (7)"
+    ]
+  }
+}

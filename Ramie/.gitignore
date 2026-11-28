@@ -1,0 +1,19 @@
+# --- Unity generated ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+UserSettings/
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Output / dataset files (do NOT push) ---
+img_*.png
+img_*.jpg
+img_*.jpeg
+img_*.txt
+results/
+Assets/Snapshots/

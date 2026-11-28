@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 8583898dd2ff24157a9db645eece697d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - healthyPrefab: {fileID: 3839533871413319371, guid: 4f9205fee59e442c285ff091f966c673,
+      type: 3}
+  - diseasePrefab1: {fileID: 919132149155446097, guid: cee7a157f18bc4b27b35dd576b28aafa,
+      type: 3}
+  - diseasePrefab2: {fileID: 919132149155446097, guid: f49114817d7e945058fe02e8daae5faa,
+      type: 3}
+  - fieldBounds: {instanceID: 0}
+  - parent: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

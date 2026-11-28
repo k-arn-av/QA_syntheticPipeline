@@ -1,0 +1,22 @@
+{
+  "dataset_format": "yolo",
+  "image_extensions": [".png", ".jpg", ".jpeg"],
+  "label_extension": ".txt",
+  "classes": {
+    "0": "healthy",
+    "1": "diseased"
+  },
+  "similarity": {
+    "dhash_max_distance": 6,
+    "pixel_mae_max": 16.0
+  },
+  "gate_rules": {
+    "max_unreadable_images": 0,
+    "max_unpaired_files": 0,
+    "max_invalid_box_pct": 1.0,
+    "max_empty_label_pct": 50.0,
+    "max_exact_duplicate_groups": 0,
+    "review_near_duplicate_pairs": 1,
+    "flag_identical_box_counts_min_images": 10
+  }
+}

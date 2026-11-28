@@ -1,0 +1,8 @@
+image_a,image_b,dhash_distance,mean_abs_pixel_diff_0_to_255,is_exact
+img_00000.png,img_00081.png,5,5.703,False
+img_00017.png,img_00020.png,6,5.583,False
+img_00029.png,img_00032.png,5,4.442,False
+img_00038.png,img_00074.png,6,8.197,False
+img_00044.png,img_00074.png,6,6.091,False
+img_00044.png,img_00080.png,5,5.679,False
+img_00077.png,img_00080.png,6,4.989,False
